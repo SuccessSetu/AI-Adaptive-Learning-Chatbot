@@ -1,0 +1,142 @@
+{
+ "intents":[
+
+ {
+"tag":"greeting",
+"patterns":[
+"Hi",
+"Hello",
+"Hey",
+"Good morning",
+"Good evening",
+"Hi chatbot",
+"Hello bot",
+"Hey there",
+"How are you",
+"Is anyone there"
+],
+"responses":[
+"Hello! How can I help you today?",
+"Hi there! Ask me any question.",
+"Hello student! What would you like to learn today?"
+]
+},
+
+ {
+"tag":"ai",
+"patterns":[
+"What is AI",
+"Define artificial intelligence",
+"Explain artificial intelligence",
+"AI kya hai",
+"What do you mean by AI",
+"Who invented AI",
+"What are applications of AI",
+"What are examples of AI",
+"What is AI in simple words",
+"Explain AI technology"
+],
+"responses":[
+"Artificial Intelligence is the simulation of human intelligence in machines.",
+"AI enables computers to perform tasks that normally require human intelligence."
+]
+},
+
+ {
+"tag":"machinelearning",
+"patterns":[
+"What is machine learning",
+"Define machine learning",
+"Explain machine learning",
+"What is ML",
+"What are types of machine learning",
+"What is supervised learning",
+"What is unsupervised learning",
+"What is reinforcement learning",
+"ML kya hai",
+"Explain ML in simple terms"
+],
+"responses":[
+"Machine learning is a subset of artificial intelligence that allows systems to learn from data.",
+"ML uses algorithms to identify patterns and make predictions."
+]
+},
+
+{
+"tag":"python",
+"patterns":[
+"What is Python",
+"Explain Python",
+"Define Python",
+"What is Python programming",
+"What are uses of Python",
+"Why Python is popular",
+"Python kaha use hota hai",
+"What are features of Python",
+"What is Python language",
+"Explain Python in simple words"
+],
+"responses":[
+"Python is a high level programming language used in AI, data science and web development.",
+"Python is easy to learn and widely used in modern software development."
+]
+},
+
+{
+"tag":"datascience",
+"patterns":[
+"What is data science",
+"Explain data science",
+"Define data science",
+"What do data scientists do",
+"What are tools of data science",
+"What is data analysis",
+"Explain big data",
+"What is data visualization",
+"Data science kya hai",
+"What are applications of data science"
+],
+"responses":[
+"Data science is a field that uses statistics, programming and machine learning to analyze data.",
+"It helps organizations make better decisions based on data."
+]
+},
+
+{
+"tag":"chatbot",
+"patterns":[
+"What is a chatbot",
+"Explain chatbot",
+"Define chatbot",
+"How chatbots work",
+"What are AI chatbots",
+"Examples of chatbots",
+"What is conversational AI",
+"How to build chatbot",
+"Chatbot kya hai",
+"What is virtual assistant"
+],
+"responses":[
+"A chatbot is a software application that can simulate human conversation using artificial intelligence.",
+"Chatbots are used in customer service, education and many other industries."
+]
+},
+
+ {
+"tag":"goodbye",
+"patterns":[
+"Bye",
+"Goodbye",
+"See you",
+"See you later",
+"Bye chatbot",
+"Talk later"
+],
+"responses":[
+"Goodbye! Have a great day.",
+"See you later! Keep learning."
+]
+}
+
+ ]
+}
