@@ -28,15 +28,19 @@ function send(){
 
 let text=document.getElementById("text").value
 
-fetch("/get?msg="+text)
+if(text.trim() === "") return
+
+fetch("/get?msg=" + encodeURIComponent(text))
 .then(r=>r.text())
 .then(data=>{
 
-document.getElementById("chat").innerHTML+=
-"<p><b>You:</b> "+text+"</p>"
+let chat=document.getElementById("chat")
 
-document.getElementById("chat").innerHTML+=
-"<p><b>Bot:</b> "+data+"</p>"
+chat.innerHTML += "<p><b>You:</b> " + text + "</p>"
+chat.innerHTML += "<p><b>Bot:</b> " + data + "</p>"
+
+document.getElementById("text").value = ""   
+chat.scrollTop = chat.scrollHeight           
 
 })
 

@@ -11,15 +11,20 @@ with open("intents.json") as f:
 
 def get_response(msg):
 
-    X=vectorizer.transform([msg])
-    tag=model.predict(X)[0]
+    msg = msg.lower().strip()
+
+    X = vectorizer.transform([msg])
+
+    if X.nnz == 0:
+        return "Sorry, I don't understand. Please ask valid questions."
+
+    tag = model.predict(X)[0]
 
     for intent in intents["intents"]:
-        if intent["tag"]==tag:
+        if intent["tag"] == tag:
             return random.choice(intent["responses"])
 
     return "I don't understand"
-
 @app.route("/")
 def home():
     return render_template("index.html")
